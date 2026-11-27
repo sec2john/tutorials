@@ -1,0 +1,21 @@
+# Entornos virtuales
+.venv*/
+venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.wav
+
+# Configuración y secretos
+.env
+.env.*
+*.secret
+
+# Repositorios Git anidados
+**/.git/
+
