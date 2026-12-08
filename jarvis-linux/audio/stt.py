@@ -1,7 +1,7 @@
 
 """
 Reconocimiento de voz local para Jarvis.
-Utiliza faster-whisper con ejecución en CPU.
+Utiliza faster-whisper con ejecución en CPU. (Importante CPU, asi no ocupamos VRAM)
 """
 
 import numpy as np

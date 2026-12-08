@@ -1,6 +1,7 @@
 
 """
 Punto de entrada de Jarvis Linux.
+Programa principal.
 Integra wake word, captura de voz, STT, Nanobot y TTS.
 """
 

@@ -1,6 +1,6 @@
 
 """
-Efectos de sonido de Jarvis.
+Efectos de sonido de Jarvis. BUUP!
 """
 
 import numpy as np

@@ -1,6 +1,6 @@
 """
 Puente entre Jarvis Linux y Nanobot.
-Utiliza una conexión WebSocket persistente con Nanobot Gateway.
+Utiliza una conexión WebSocket persistente con Nanobot Gateway. Necesario iniciar nanobot primero!
 """
 
 import asyncio
@@ -24,6 +24,7 @@ class NanobotBridge:
         self.client_id = client_id
         self.response_timeout = response_timeout
 
+        #confioguracion local de nanobot
         self.config_path = (
             Path.home() / ".nanobot" / "config.json"
         )
@@ -109,7 +110,7 @@ class NanobotBridge:
                 f"{ws_config['port']}"
                 f"{ws_config['path']}?{query}"
             )
-
+            #conexion
             self.websocket = await websockets.connect(
                 uri,
                 open_timeout=10,
@@ -169,7 +170,7 @@ class NanobotBridge:
             await self.close()
             raise
 
-
+    #funcion principal para pedirle cosas a nanobot
     async def ask(self, message):
         """Envía una petición y devuelve la respuesta completa."""
 
@@ -184,7 +185,7 @@ class NanobotBridge:
             return ""
 
         async with self._request_lock:
-
+            #instruccion base
             await self.websocket.send(
                 json.dumps({
                     "content": (

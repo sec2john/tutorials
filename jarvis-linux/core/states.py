@@ -12,7 +12,7 @@ class JarvisState(Enum):
     SPEAKING = auto()
     ERROR = auto()
 
-
+#Clase para controlar los estados del reSpekaer (colores)
 class StateController:
     PROFILES = {
         JarvisState.WAKE_WORD: {
@@ -61,7 +61,7 @@ class StateController:
             | (int(g * factor) << 8)
             | int(b * factor)
         )
-
+    #efecto respiración
     def _animate_breathing(
         self, stop_event, color, period, min_brightness, max_brightness
     ):

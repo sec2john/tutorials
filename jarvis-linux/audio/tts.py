@@ -1,7 +1,7 @@
 """
 Síntesis de voz local para Jarvis.
 Utiliza Piper con la voz Davefx Medium (es_ES).
-Reproduce el audio por los altavoces Logitech USB.
+Reproduce el audio por los altavoces (Los míos son Logitech USB.)
 """
 
 import math
